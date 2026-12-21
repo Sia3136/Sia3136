@@ -29,7 +29,7 @@ From implementing transformer architectures in raw PyTorch and fine-tuning domai
 - Engineered a multi-camera CV pipeline turning passive RTSP/MJPEG streams into real-time anomaly alerts at **~30ms end-to-end frame latency (30+ FPS)**.
 - Combined `CLAHE` low-light normalization, `YOLOv8s`, and `ByteTrack` identity persistence with a scale-invariant **Dual-Triangle Sight Tracker** (gaze estimation without eye-trackers) and **invigilator coordinate suppression** to eliminate false positives.
 - Decoupled edge workers from `FastAPI` + `PostgreSQL` via `Redis Pub/Sub` and `WebSockets`, backed by `Groq` explainability logs and `pytest` false-positive regression tests.  
-**Links:** [Repository](https://github.com/Sia3136/ViewX)·[Blog](https://gradientsandgroundtruth.hashnode.dev/viewx-exam-proctoring-that-explains-every-alert)
+**Links:** [Repository](https://github.com/Sia3136/ViewX) · [Blog](https://gradientsandgroundtruth.hashnode.dev/viewx-exam-proctoring-that-explains-every-alert)
 ### BidCraft — *Full-Stack Creator Marketplace (Live in Production)*
 - Built and deployed a 3-tier marketplace (`Next.js 16`, `Express`, `PostgreSQL`, `Upstash Redis`) supporting **fixed-price checkout, live auctions, and private offer negotiation** across 9 API domains.
 - Synchronized live auction clocks via `Socket.io`, automated transactional winner settlement with `node-cron`, and secured payments with webhook-verified `Razorpay` escrow, `15m/7d` rotating `httpOnly` JWTs, and Redis rate limiting.
