@@ -23,19 +23,18 @@ From implementing transformer architectures in raw PyTorch and fine-tuning domai
 - Built a **16,736-parameter Pre-LN Decoder-Only Transformer** using raw `nn.Embedding`, `nn.Linear`, and `nn.LayerNorm` (zero `nn.Transformer` abstractions) over a **1.11M-character** corpus (`65`-char vocab, `block_size=32`, `AdamW`).
 - Hand-coded scaled dot-product self-attention, upper-triangular `-∞` causal masking, residual highways, and a 4× expanded GELU FFN (`8,352` params).
 - Dropped validation perplexity from **65.00 → 10.05** (`val_loss 4.17 → 2.31`) in 5 epochs and documented the full tensor-shape and gradient math breakdown.  
-**Links:** [Repository](https://github.com/Sia3136/Tiny-Shakespeare-Decoder-Only-Transformer-Language-Model) · [Hashnode Blog](https://gradientsandgroundtruth.hashnode.dev/building-a-decoder-only-transformer-from-scratch-a-tiny-shakespeare-experiment)
+**Links:** [Repository](https://github.com/Sia3136/Tiny-Shakespeare-Decoder-Only-Transformer-Language-Model) · [Blog](https://gradientsandgroundtruth.hashnode.dev/building-a-decoder-only-transformer-from-scratch-a-tiny-shakespeare-experiment)
 
 ### ViewX — *Real-Time AI Surveillance & Proctoring (Top 6 — DrishtiAI Hackathon)*
 - Engineered a multi-camera CV pipeline turning passive RTSP/MJPEG streams into real-time anomaly alerts at **~30ms end-to-end frame latency (30+ FPS)**.
 - Combined `CLAHE` low-light normalization, `YOLOv8s`, and `ByteTrack` identity persistence with a scale-invariant **Dual-Triangle Sight Tracker** (gaze estimation without eye-trackers) and **invigilator coordinate suppression** to eliminate false positives.
 - Decoupled edge workers from `FastAPI` + `PostgreSQL` via `Redis Pub/Sub` and `WebSockets`, backed by `Groq` explainability logs and `pytest` false-positive regression tests.  
-**Links:** [Repository](https://github.com/Sia3136/ViewX)
-
+**Links:** [Repository](https://github.com/Sia3136/ViewX) [Blog](https://gradientsandgroundtruth.hashnode.dev/viewx-exam-proctoring-that-explains-every-alert)
 ### BidCraft — *Full-Stack Creator Marketplace (Live in Production)*
 - Built and deployed a 3-tier marketplace (`Next.js 16`, `Express`, `PostgreSQL`, `Upstash Redis`) supporting **fixed-price checkout, live auctions, and private offer negotiation** across 9 API domains.
 - Synchronized live auction clocks via `Socket.io`, automated transactional winner settlement with `node-cron`, and secured payments with webhook-verified `Razorpay` escrow, `15m/7d` rotating `httpOnly` JWTs, and Redis rate limiting.
 - Hardened mutating endpoints with `Joi` schemas, parameterized `pg` queries, and `Jest` + `Supertest` integration tests, paired with a custom end-to-end UI design.  
-**Links:** [Repository](https://github.com/Sia3136/BidCraft) · [Live App](https://bid-craft-nine.vercel.app) · [Hashnode Blog](https://gradientsandgroundtruth.hashnode.dev/bidcraft-building-trust-into-a-creator-marketplace) · [Dribbble](https://dribbble.com/shots/27878056-BidCraft-Where-Indian-Craft-Meets-Honest-Commerce)
+**Links:** [Repository](https://github.com/Sia3136/BidCraft) · [Live App](https://bid-craft-nine.vercel.app) · [Blog](https://gradientsandgroundtruth.hashnode.dev/bidcraft-building-trust-into-a-creator-marketplace) · [Dribbble](https://dribbble.com/shots/27878056-BidCraft-Where-Indian-Craft-Meets-Honest-Commerce)
 
 ### CodeShieldAI — *Hybrid Code Vulnerability Scanner*
 - Built a hybrid static-plus-neural vulnerability scanner combining fine-tuned `GraphCodeBERT` and `CodeBERT` with a deterministic **8-language rule engine** (`Python`, `Java`, `C`, `C++`, `JS/TS`, `PHP`, `C#`, `SQL`).
